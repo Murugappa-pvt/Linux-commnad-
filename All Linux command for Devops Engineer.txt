@@ -1,0 +1,37 @@
+ls                             Checking List                    apt list                       list all appliacion on ubnutu
+pwd                            print Working Direcotry          apt list | gre  "nginx"        list all appliacion on nginx
+whoami                         who are you                      cal                            Display Calander 
+touch                          create file       
+mkdir                          create Direcotry
+cd                             change Direcotry
+cd .                           current Direcotry
+cd ..                          Previous Directory
+ls -a                          list hiden file 
+vim                            file Editor
+rm -f                          Delete file 
+rm -rf                         Delete Direcotry
+cp                             copy file and Direcotry
+mv                             move file and Direcotry
+grep                           find contant in file
+grep -i                        find all contant in file 
+date                           show date 
+cat                            show the file contant
+echo                           add the contant in file 
+df -h                          chekk Attached disk
+du -h                          check all disk 
+lsblk                          check partion 
+cat /etc/os-release            check os information
+top                            check processer
+free -m                        check memory in mb
+chmod                          change permission in file 
+chown                          change permission in ownership
+systmctl                       know the service status 
+useradd                        Add the user 
+passwd                         change the password
+zip/unzip                      zip and unzip file 
+wget                           download file from Linux
+mv                             rename file
+kill                           stop process
+
+ 
+     
